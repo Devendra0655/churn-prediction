@@ -1,0 +1,11 @@
+{
+  "dataset_path": "data/Telco-Customer-Churn.csv",
+  "target": "Churn",
+  "id_column": "customerID",
+  "test_size": 0.2,
+  "random_state": 42,
+  "model": {"n_estimators": 300, "class_weight": "balanced", "n_jobs": -1},
+  "top_features": 15,
+  "models_dir": "models",
+  "reports_dir": "reports"
+}
